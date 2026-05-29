@@ -1,0 +1,9 @@
+Escribe un texto de 8 a 10 líneas respondiendo la siguiente pregunta:
+
+¿Por qué es importante que las comunidades o iniciativas ciudadanas puedan 
+construir herramientas tecnológicas propias utilizando tecnologías 
+abiertas como Node.js?
+
+Es importante que las comunidades aprendar a construir sus propias herramientas utilizando
+Node.js porque pueden tener un control de lo que se publica en las aplicaciones o programas y de la misma
+manera hacer un uso responsable de los datos obtenidos para el beneficio de los usuarios.
